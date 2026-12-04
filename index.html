@@ -1,0 +1,425 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Magical Birthday for Talihaa 💗</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="intro" id="intro">
+    <div class="intro-stars">✦　✧　✦　✧　✦</div>
+    <div class="intro-card">
+      <div class="small-crown">♕</div>
+      <p class="eyebrow">A SPECIAL SURPRISE FOR</p>
+      <h1>Talihaa</h1>
+      <p class="intro-sub">A little world made just for you...</p>
+      <div class="intro-flower">🌸</div>
+      <button id="startBtn" class="gold-btn">Open Your Surprise ✨</button>
+      <p class="tiny-note">Turn your volume up for the magic ♡</p>
+    </div>
+  </div>
+
+  <audio id="music" preload="auto"></audio>
+
+  <div class="top-progress" id="topProgress">
+    <span id="pageCount">01 / 20</span>
+    <div class="progress-track"><div id="progressFill"></div></div>
+    <span>♡</span>
+  </div>
+
+  <main id="journey" class="hidden">
+
+    <!-- PAGE 1 -->
+    <section class="scene theme-black active" id="invitation" data-music="dreamylove.m4a">
+      <div class="scene-content">
+        <span class="scene-number">01 — THE INVITATION</span>
+        <div class="floating-orb">✧</div>
+        <p class="eyebrow">A VERY SPECIAL DAY IS HERE</p>
+        <h1 class="hero-title">A Magical World<br>Awaits <em>You</em></h1>
+        <p class="lead">Dear Talihaa, tonight a little magical world has opened its doors just for you. Every corner holds a surprise, every light carries a wish, and every page has something special waiting.</p>
+        <div class="ornament">✧ ───── ♡ ───── ✧</div>
+        <p class="wish-text">Take your time. Explore every little detail. Some surprises are waiting to be discovered, and some messages are waiting just for you.</p>
+        <div class="door">🚪</div>
+        <p class="soft-text">Your magical journey begins here...</p>
+        <button class="next-btn">Enter the Magic ✨</button>
+      </div>
+    </section>
+
+    <!-- PAGE 2 -->
+    <section class="scene theme-countdown" id="countdown" data-music="countdownbirthday.m4a">
+      <div class="scene-content center-content">
+        <span class="scene-number">02 — THE BIG MOMENT</span>
+        <div class="moon">🌙</div>
+        <p class="eyebrow">SOME MOMENTS DESERVE A COUNTDOWN</p>
+        <h1 class="hero-title">Ready, Talihaa?</h1>
+        <div class="count-number" id="countNumber">10</div>
+        <p class="lead" id="countMessage">Something beautiful is about to happen...</p>
+        <div class="birthday-reveal hidden" id="birthdayReveal">
+          <div class="cake-big">🎂</div>
+          <p class="eyebrow">TODAY IS ALL ABOUT YOU</p>
+          <h1 class="birthday-title">HAPPY BIRTHDAY<br><em>TALIHAAA!</em></h1>
+          <p class="lead">May your day sparkle with happiness, your heart stay full of peace, and your year bring countless beautiful moments. 💗</p>
+          <div class="sparkle-line">✧ ✦ ✧ ✦ ✧</div>
+          <p id="audioWait" class="soft-text">Enjoy your birthday song... ♡</p>
+        </div>
+        <button class="next-btn hidden" id="countNext">Continue the Journey ✨</button>
+      </div>
+    </section>
+
+    <!-- PAGE 3 -->
+    <section class="scene theme-sky" id="sky" data-music="dreamylove.m4a">
+      <div class="scene-content">
+        <span class="scene-number">03 — BIRTHDAY SKY</span>
+        <div class="sky-scene">🌙 <span>✦</span> ✨ <span>☁️</span> ✧</div>
+        <p class="eyebrow">A SKY FULL OF WISHES</p>
+        <h1 class="hero-title">Tonight, Even the Stars<br>Are Celebrating You</h1>
+        <p class="lead">Look up, Talihaa. Imagine the whole sky glowing softly, with little stars twinkling just to celebrate the day you came into this world.</p>
+        <p class="wish-text">May your nights be peaceful, your mornings hopeful, and your path always bright. May every new day bring a reason to smile and every difficult moment become a little easier with time.</p>
+        <p class="wish-text">If every star could carry one wish, the sky would be filled with beautiful wishes for you. And if the moon could speak, it would remind you how precious this day is.</p>
+        <div class="star-row">✦　✧　⭐　✧　✦</div>
+        <p class="soft-text">A whole universe is celebrating you tonight. ♡</p>
+        <button class="next-btn">Visit the Garden 🌸</button>
+      </div>
+    </section>
+
+    <!-- PAGE 4 -->
+    <section class="scene theme-garden" id="garden" data-music="dreamylove.m4a">
+      <div class="scene-content">
+        <span class="scene-number">04 — ENCHANTED GARDEN</span>
+        <div class="garden-art">🌷 🌹 🌸 🦋 🌼</div>
+        <p class="eyebrow">A GARDEN THAT BLOOMS FOR YOU</p>
+        <h1 class="hero-title">The Garden of<br>Little Happiness</h1>
+        <p class="lead">Welcome to a garden where every flower carries a little wish and every glowing firefly brings a tiny moment of happiness.</p>
+        <div class="flower-cards">
+          <div class="flower-card">🌹 <b>Love</b><small>May you always feel valued.</small></div>
+          <div class="flower-card">🌼 <b>Joy</b><small>May laughter find you often.</small></div>
+          <div class="flower-card">🌷 <b>Peace</b><small>May your heart feel calm.</small></div>
+        </div>
+        <p class="wish-text">May your life bloom in its own beautiful way. Never feel that you have to rush. The loveliest flowers take their own time to bloom, and beautiful things can happen at their own pace.</p>
+        <button class="next-btn">Meet the Little Messengers 🐦</button>
+      </div>
+    </section>
+
+    <!-- PAGE 5 -->
+    <section class="scene theme-birds" id="birds" data-music="dreamylove.m4a">
+      <div class="scene-content">
+        <span class="scene-number">05 — BIRDS DELIVER LETTERS</span>
+        <div class="bird-stage">
+          <div class="bird bird-one">🐦</div>
+          <div class="bird bird-two">🕊️</div>
+          <div class="bird-envelope" id="birdEnvelope">💌</div>
+        </div>
+        <p class="eyebrow">A LITTLE MESSAGE HAS ARRIVED</p>
+        <h1 class="hero-title">Letters From<br>The Little Birds</h1>
+        <p class="lead">A tiny messenger has flown a long way to bring you a special letter. Tap the envelope to open it.</p>
+        <button class="gold-btn" id="openBirdLetter">Open the Bird's Letter 💌</button>
+        <div class="letter-reveal hidden" id="birdLetter">
+          <h2>Dear Talihaa,</h2>
+          <p>May you always have beautiful reasons to smile. May the people around you bring kindness, may your efforts bring good results, and may your heart always find comfort in the things that matter most.</p>
+          <p>Never forget that you deserve respect, happiness, peace and all the good things life has to offer.</p>
+          <span>With a little birthday magic ♡</span>
+        </div>
+        <button class="next-btn">Follow the Butterflies 🦋</button>
+      </div>
+    </section>
+
+    <!-- PAGE 6 -->
+    <section class="scene theme-butterfly" id="butterflies" data-music="Birthday piano romentic.m4a">
+      <div class="scene-content">
+        <span class="scene-number">06 — BUTTERFLY SECRETS</span>
+        <div class="butterfly-cloud">🦋　🦋　🦋</div>
+        <p class="eyebrow">THREE LITTLE SECRETS</p>
+        <h1 class="hero-title">Catch a Butterfly,<br>Find a Message</h1>
+        <p class="lead">Three butterflies have brought three little messages. Tap each one to discover what it carries.</p>
+        <div class="butterfly-list">
+          <button class="secret-butterfly" data-message="Your kindness can make an ordinary day feel special. Never underestimate the good you bring into the world.">🦋 <span>Butterfly One</span></button>
+          <button class="secret-butterfly" data-message="May you always find strength when life feels difficult, and hope when the road seems unclear.">🦋 <span>Butterfly Two</span></button>
+          <button class="secret-butterfly" data-message="You are allowed to grow, change, dream big and create a beautiful life at your own pace.">🦋 <span>Butterfly Three</span></button>
+        </div>
+        <div class="secret-message" id="butterflyMessage">Choose a butterfly to reveal its message. ✨</div>
+        <p class="wish-text">May every little surprise remind you that the smallest moments can hold the biggest happiness.</p>
+        <button class="next-btn">Step Into the Rain 🌧️</button>
+      </div>
+    </section>
+
+    <!-- PAGE 7 -->
+    <section class="scene theme-rain" id="rain" data-music="Birthday piano romentic.m4a">
+      <div class="scene-content">
+        <span class="scene-number">07 — THE RAINY WORLD</span>
+        <div class="rain-art">☁️　🌧️　☔　🌧️</div>
+        <p class="eyebrow">A QUIET MOMENT IN THE RAIN</p>
+        <h1 class="hero-title">Even Rain<br>Can Feel Magical</h1>
+        <p class="lead">Imagine a peaceful evening, soft rain falling outside, warm lights glowing in the distance and the world slowing down for a little while.</p>
+        <p class="wish-text">Life will not always be sunny. Some days may be cloudy, some plans may take longer, and some answers may arrive later than expected. But a cloudy day does not mean the sunshine is gone forever.</p>
+        <p class="wish-text">May you always have patience for difficult days and hope for brighter ones. May every storm pass gently and leave behind a fresh beginning.</p>
+        <div class="rain-window">☔　💧　💧　☁️</div>
+        <button class="next-btn">Let the Sunshine In ☀️</button>
+      </div>
+    </section>
+
+    <!-- PAGE 8 -->
+    <section class="scene theme-sunshine" id="sunshine" data-music="Birthday piano romentic.m4a">
+      <div class="scene-content">
+        <span class="scene-number">08 — SUNSHINE WORLD</span>
+        <div class="sun-art">☀️</div>
+        <p class="eyebrow">THE CLOUDS ARE MOVING AWAY</p>
+        <h1 class="hero-title">Hello, Sunshine!</h1>
+        <p class="lead">The rain has passed, the clouds are opening, and warm golden sunlight is filling the garden.</p>
+        <p class="wish-text">May your days be filled with new opportunities, peaceful mornings, happy conversations and moments that make you feel grateful to be exactly where you are.</p>
+        <p class="wish-text">Whenever a day feels heavy, remember that it is only one page of a much bigger story. There are still so many lovely chapters waiting ahead.</p>
+        <div class="rainbow">🌈</div>
+        <button class="next-btn">Discover the Floating Hearts 💗</button>
+      </div>
+    </section>
+
+    <!-- PAGE 9 -->
+    <section class="scene theme-hearts" id="hearts" data-music="romentic.mp3">
+      <div class="scene-content">
+        <span class="scene-number">09 — TEN LITTLE HEARTS</span>
+        <div class="heart-sky">💗　💕　💖　💞</div>
+        <p class="eyebrow">TEN LITTLE REASONS TO SMILE</p>
+        <h1 class="hero-title">Collect the<br>Floating Hearts</h1>
+        <p class="lead">Tap each heart to reveal a little reminder. There are ten waiting for you.</p>
+        <div class="heart-grid" id="heartGrid">
+          <button class="heart-item" data-message="You deserve kindness.">💗</button>
+          <button class="heart-item" data-message="Your dreams matter.">💖</button>
+          <button class="heart-item" data-message="Your smile is worth celebrating.">💕</button>
+          <button class="heart-item" data-message="Your efforts are important.">💞</button>
+          <button class="heart-item" data-message="You deserve peaceful days.">💓</button>
+          <button class="heart-item" data-message="Keep believing in yourself.">💗</button>
+          <button class="heart-item" data-message="You can grow at your own pace.">💖</button>
+          <button class="heart-item" data-message="May good news find you.">💕</button>
+          <button class="heart-item" data-message="May your heart stay hopeful.">💞</button>
+          <button class="heart-item" data-message="You are worth celebrating.">💓</button>
+        </div>
+        <p class="counter" id="heartCounter">0 / 10 hearts collected</p>
+        <div class="secret-message" id="heartMessage">Tap a heart to collect its wish.</div>
+        <button class="next-btn">Make a Wish at the Well ✨</button>
+      </div>
+    </section>
+
+    <!-- PAGE 10 -->
+    <section class="scene theme-well" id="well" data-music="romentic.mp3">
+      <div class="scene-content">
+        <span class="scene-number">10 — THE WISHING WELL</span>
+        <div class="well-art">🪷<br>⛲<br>✨</div>
+        <p class="eyebrow">A WISH FROM THE HEART</p>
+        <h1 class="hero-title">The Magical<br>Wishing Well</h1>
+        <p class="lead">A little golden coin is waiting. Tap the coin and let a beautiful dua appear from the water.</p>
+        <button class="gold-btn coin-btn" id="wishCoin">🪙 Drop the Golden Coin</button>
+        <div class="letter-reveal hidden" id="wellWish">
+          <h2>A Special Dua</h2>
+          <p>May Allah bless your life with peace, good health, happiness, beneficial knowledge and countless opportunities. May He protect you from worries, guide you towards what is best and make every coming year better than the last. Ameen. 🤲</p>
+        </div>
+        <p class="wish-text">Some wishes are spoken, some are kept quietly in the heart, and some are offered as prayers. May the best of them find their way to you.</p>
+        <button class="next-btn">Open the Music Box 🎶</button>
+      </div>
+    </section>
+
+    <!-- PAGE 11 -->
+    <section class="scene theme-musicbox" id="musicbox" data-music="romentic.mp3">
+      <div class="scene-content">
+        <span class="scene-number">11 — THE MAGICAL MUSIC BOX</span>
+        <div class="musicbox-art">🎁 ✨ 🎀</div>
+        <p class="eyebrow">A LITTLE BOX FULL OF MAGIC</p>
+        <h1 class="hero-title">Turn the Little Key</h1>
+        <p class="lead">A beautiful music box is waiting to be opened. Tap it to reveal what is hidden inside.</p>
+        <button class="musicbox-button" id="musicBoxBtn">🎀 Open the Music Box</button>
+        <div class="letter-reveal hidden" id="musicBoxMessage">
+          <div class="petals">🌹 🌸 🌷 🌸 🌹</div>
+          <h2>A Wish for You</h2>
+          <p>May your life be decorated with lovely memories, gentle people, exciting opportunities and little moments that make you smile for no reason at all.</p>
+        </div>
+        <p class="wish-text">May you never lose your sense of wonder. There is beauty in small things: a kind message, a beautiful sunset, a favourite song or a peaceful moment.</p>
+        <button class="next-btn">Turn the Pages of Wishes 📖</button>
+      </div>
+    </section>
+
+    <!-- PAGE 12 -->
+    <section class="scene theme-book" id="book" data-music="cute.m4a">
+      <div class="scene-content">
+        <span class="scene-number">12 — THE BOOK OF WISHES</span>
+        <div class="book-art">📖 ✨</div>
+        <p class="eyebrow">A BOOK WITH NO LASTING LIMITS</p>
+        <h1 class="hero-title">A New Page,<br>A New Beautiful Wish</h1>
+        <p class="lead">Dear Talihaa, may this new chapter of your life be full of discoveries, growth and beautiful surprises.</p>
+        <div class="wish-page">
+          <h2>Chapter One — Happiness</h2>
+          <p>May you find happiness in ordinary moments, not only in big celebrations. May you enjoy peaceful mornings, meaningful friendships, family laughter and the little things that make a day feel complete.</p>
+          <h2>Chapter Two — Dreams</h2>
+          <p>May you have the courage to follow your dreams, the patience to work towards them and the confidence to believe that your efforts matter. May doors open when the time is right.</p>
+          <h2>Chapter Three — Peace</h2>
+          <p>May your heart find calmness, your mind find clarity and your days bring more reasons to feel thankful. May you always be surrounded by people who treat you with kindness.</p>
+        </div>
+        <button class="next-btn">Visit the Memory Room 💌</button>
+      </div>
+    </section>
+
+    <!-- PAGE 13 -->
+    <section class="scene theme-memories" id="memories" data-music="cute.m4a">
+      <div class="scene-content">
+        <span class="scene-number">13 — OUR CHAT MEMORIES</span>
+        <div class="memory-stars">✧ 💗 ✧</div>
+        <p class="eyebrow">LITTLE MOMENTS, KEPT CLOSE</p>
+        <h1 class="hero-title">The Memory Room</h1>
+        <p class="lead">Some conversations become little memories. Tap a screenshot to see it clearly. Tap again to blur it.</p>
+        <div class="memory-grid">
+          <img src="chat1.png" alt="Chat memory one" class="memory-image" loading="lazy">
+          <img src="chat2.png" alt="Chat memory two" class="memory-image" loading="lazy">
+          <img src="chat3.png" alt="Chat memory three" class="memory-image" loading="lazy">
+          <img src="chat4.png" alt="Chat memory four" class="memory-image" loading="lazy">
+          <img src="chat5.png" alt="Chat memory five" class="memory-image" loading="lazy">
+        </div>
+        <p class="wish-text">A memory does not have to be grand to be meaningful. Sometimes it is just a message, a laugh, a silly conversation or a moment that makes you smile again when you remember it.</p>
+        <p class="soft-text">A little collection of moments, just for this birthday journey. ♡</p>
+        <button class="next-btn">Let's Play a Little Game 🎮</button>
+      </div>
+    </section>
+
+    <!-- PAGE 14 -->
+    <section class="scene theme-game" id="game1" data-music="cute.m4a">
+      <div class="scene-content">
+        <span class="scene-number">14 — HEART CATCHING GAME</span>
+        <div class="game-art">💗 💖 💕</div>
+        <p class="eyebrow">A LITTLE BIRTHDAY CHALLENGE</p>
+        <h1 class="hero-title">Catch 10 Hearts!</h1>
+        <p class="lead">Tap the hearts below until you collect all ten. No pressure — just a little fun!</p>
+        <div class="game-heart" id="gameHeart">💗</div>
+        <p class="counter" id="gameCounter">0 / 10</p>
+        <button class="gold-btn" id="catchHeart">Catch a Heart 💗</button>
+        <div class="secret-message" id="gameWin"></div>
+        <button class="skip-btn">Skip this game →</button>
+        <button class="next-btn">Try the Star Riddle ⭐</button>
+      </div>
+    </section>
+
+    <!-- PAGE 15 -->
+    <section class="scene theme-riddle" id="riddle" data-music="dreamylove.m4a">
+      <div class="scene-content">
+        <span class="scene-number">15 — THE STAR RIDDLE</span>
+        <div class="riddle-art">🌌 ⭐ 🌟</div>
+        <p class="eyebrow">CAN YOU SOLVE THIS?</p>
+        <h1 class="hero-title">A Little Mystery</h1>
+        <div class="riddle-card">
+          <p>I shine at night but I am not a lamp. I twinkle in the sky but I am not a diamond. What am I?</p>
+          <input id="riddleAnswer" type="text" placeholder="Type your answer..." autocomplete="off">
+          <button class="gold-btn" id="checkRiddle">Check Answer</button>
+          <p id="riddleResult" class="secret-message"></p>
+        </div>
+        <p class="wish-text">Every little challenge is more fun when you enjoy the journey. And remember, you can always skip a game if you want to continue exploring.</p>
+        <button class="skip-btn">Skip this game →</button>
+        <button class="next-btn">Meet the Little Bunny 🐰</button>
+      </div>
+    </section>
+
+    <!-- PAGE 16 -->
+    <section class="scene theme-bunny" id="bunny" data-music="dreamylove.m4a">
+      <div class="scene-content">
+        <span class="scene-number">16 — BUNNY'S GIFT DELIVERY</span>
+        <div class="bunny-art">🐰 🎀</div>
+        <p class="eyebrow">SPECIAL DELIVERY!</p>
+        <h1 class="hero-title">A Little Bunny<br>Has a Gift for You</h1>
+        <p class="lead">Look who hopped all the way here! A tiny bunny is carrying a special present.</p>
+        <button class="gold-btn" id="bunnyGiftBtn">Receive the Gift 🎁</button>
+        <div class="letter-reveal hidden" id="bunnyGift">
+          <div class="gift-art">🎁</div>
+          <h2>A Little Birthday Wish</h2>
+          <p>May life surprise you with beautiful opportunities, kind people, joyful news and moments that make you feel truly grateful. This little gift carries a big wish for your happiness.</p>
+        </div>
+        <p class="wish-text">The best gifts are not always wrapped in ribbons. Sometimes they are moments, memories, kindness and the feeling of being appreciated.</p>
+        <button class="next-btn">Unlock the Treasure Chest 🔐</button>
+      </div>
+    </section>
+
+    <!-- PAGE 17 -->
+    <section class="scene theme-treasure" id="treasure" data-music="dreamylove.m4a">
+      <div class="scene-content">
+        <span class="scene-number">17 — THE SECRET TREASURE</span>
+        <div class="treasure-art">🗝️ ✨ 🏆</div>
+        <p class="eyebrow">ONE LAST SECRET TO UNLOCK</p>
+        <h1 class="hero-title">The Golden<br>Treasure Chest</h1>
+        <p class="lead">A little treasure chest is waiting. Tap the key to unlock the birthday surprise hidden inside.</p>
+        <button class="gold-btn" id="treasureBtn">🔑 Unlock the Chest</button>
+        <div class="letter-reveal hidden" id="treasureReveal">
+          <div class="gift-art">💎</div>
+          <h2>Your Treasure</h2>
+          <p>May your future be richer in happiness, peace, wisdom, good health and meaningful memories. May you always recognise your own worth and keep moving towards the life you dream of.</p>
+        </div>
+        <p class="wish-text">This little treasure is a reminder that you deserve beautiful things, not just on your birthday, but throughout the year.</p>
+        <button class="next-btn">Read Your Personal Letter 💌</button>
+      </div>
+    </section>
+
+    <!-- PAGE 18 -->
+    <section class="scene theme-letter" id="letter" data-music="letter.mp3">
+      <div class="scene-content">
+        <span class="scene-number">18 — A PERSONAL LETTER</span>
+        <div class="letter-art">💌 🌹</div>
+        <p class="eyebrow">A FEW WORDS FROM ARHUU</p>
+        <h1 class="hero-title">A Letter<br>For Talihaa</h1>
+        <div class="long-letter">
+          <p>Dear Talihaa,</p>
+          <p>Happy Birthday! I wanted to make something different for your special day — not just a simple message, but a little journey filled with surprises, memories, wishes and tiny details.</p>
+          <p>I hope this new year of your life brings you peace in your heart, confidence in your steps and happiness in the little moments. I hope you keep smiling, keep learning and keep believing in the beautiful possibilities ahead of you.</p>
+          <p>May your efforts bring success, may your prayers find beautiful answers, and may you always have the strength to move forward. Whenever life feels confusing, I hope you find clarity. Whenever you feel tired, I hope you find rest. And whenever something good happens, I hope you take a moment to enjoy it fully.</p>
+          <p>Thank you for being part of so many little memories. I hope this birthday surprise makes you smile and gives you a memory that feels different from all the usual birthday wishes.</p>
+          <p>Keep shining, keep growing and never forget that your happiness matters.</p>
+          <p class="signature">With lots of birthday wishes,<br><strong>Arhuu ♡</strong></p>
+        </div>
+        <button class="next-btn">A Garden Full of Duas 🤲</button>
+      </div>
+    </section>
+
+    <!-- PAGE 19 -->
+    <section class="scene theme-dua" id="dua" data-music="letter.mp3">
+      <div class="scene-content">
+        <span class="scene-number">19 — THE SECRET DUA GARDEN</span>
+        <div class="dua-moon">🌙 ✨</div>
+        <p class="eyebrow">FOUR LITTLE PRAYERS FOR YOUR YEAR</p>
+        <h1 class="hero-title">A Garden of<br>Beautiful Duas</h1>
+        <p class="lead">Tap each flower to open a special dua.</p>
+        <div class="dua-list">
+          <button class="dua-btn" data-dua="May Allah bless you with good health, a peaceful heart and a life filled with goodness. Ameen.">🌸 Dua for Health</button>
+          <button class="dua-btn" data-dua="May Allah guide you towards what is best, make your decisions easy and bless your efforts with success. Ameen.">🌷 Dua for Success</button>
+          <button class="dua-btn" data-dua="May Allah protect you from worries, difficulties and sadness, and surround you with sincere and kind people. Ameen.">🌹 Dua for Protection</button>
+          <button class="dua-btn" data-dua="May Allah accept your prayers, fulfil what is good for you and make this year full of blessings. Ameen.">🌼 Dua for Blessings</button>
+        </div>
+        <div class="secret-message" id="duaMessage">Choose a flower to reveal its dua. 🤲</div>
+        <p class="wish-text">May every coming year bring you closer to the things that are good for your heart, your life and your future.</p>
+        <button class="next-btn">One Last Surprise... ✨</button>
+      </div>
+    </section>
+
+    <!-- PAGE 20 -->
+    <section class="scene theme-final" id="final" data-music="letter.mp3">
+      <div class="scene-content center-content">
+        <span class="scene-number">20 — THE GRAND FINALE</span>
+        <div class="final-fireworks">✨ 🎆 ✨</div>
+        <div class="final-cake">🎂</div>
+        <p class="eyebrow">THE END OF THIS LITTLE JOURNEY</p>
+        <h1 class="final-title">Happy Birthday<br><em>TALIHAAA!</em></h1>
+        <p class="lead">May this year be gentle with you, generous with happiness and full of moments worth remembering.</p>
+        <div class="ornament">✧ ───── ♡ ───── ✧</div>
+        <p class="wish-text">Twenty little pages, countless wishes and one special reason to celebrate. I hope this tiny world made especially for you brought a smile to your face.</p>
+        <p class="final-message">Keep smiling. Keep shining. Keep being wonderfully you. 💗</p>
+        <p class="signature">With love and duas,<br><strong>Arhuu ♡</strong></p>
+        <button class="gold-btn" id="replayBtn">Replay the Journey ↻</button>
+      </div>
+    </section>
+
+  </main>
+
+  <div class="page-nav hidden" id="pageNav">
+    <button id="prevBtn" class="nav-btn">← Previous</button>
+    <span id="navLabel">01 / 20</span>
+    <button id="nextNavBtn" class="nav-btn">Next Surprise →</button>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
